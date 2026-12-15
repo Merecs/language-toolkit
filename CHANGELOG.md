@@ -8,6 +8,12 @@ number for the build (`major.minor.patch.build`).
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-15
+
+### Fixed 
+
+- edit a workaround to fix wrong format when using semi Unicode languages like Polish in TabControles and Ring Elements 
+
 ## [1.0.1] - 2026-10-30
 
 ### Added
