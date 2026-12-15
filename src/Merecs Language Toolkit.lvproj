@@ -121,7 +121,7 @@
 				<Property Name="Bld_localDestDir" Type="Path">../builds/Packed Libs</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{2D222EAE-479C-4474-A323-FD461A98672E}</Property>
-				<Property Name="Bld_version.build" Type="Int">47</Property>
+				<Property Name="Bld_version.build" Type="Int">49</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Language Editor.lvlibp</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/Packed Libs/Language Editor.lvlibp</Property>
@@ -204,7 +204,7 @@
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{0CECB768-1C68-44A8-9E71-CB9CE918EBD3}</Property>
-				<Property Name="Bld_version.build" Type="Int">24</Property>
+				<Property Name="Bld_version.build" Type="Int">28</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Language Selection.lvlibp</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/Packed Libs/Language Selection.lvlibp</Property>
